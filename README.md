@@ -1,3 +1,9 @@
+![MyTube project banner](./readme-banner.svg)
+
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-374151?style=for-the-badge&logo=express&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-B45309?style=for-the-badge&logo=firebase&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-B91C1C?style=for-the-badge)](https://koushik272.github.io/mytube/)
+
 # MyTube
 
 > A video discovery workspace with the tools to organize what you want to watch.
